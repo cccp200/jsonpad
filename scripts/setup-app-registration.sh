@@ -17,6 +17,9 @@ APP_ID=$(az ad app create \
 
 echo "Created app registration. Client ID: $APP_ID"
 
+echo "Enabling ID token issuance (Easy Auth uses the hybrid code+id_token flow)..."
+az ad app update --id "$APP_ID" --enable-id-token-issuance true
+
 echo "Creating a client secret (valid 2 years)..."
 SECRET=$(az ad app credential reset \
   --id "$APP_ID" \
