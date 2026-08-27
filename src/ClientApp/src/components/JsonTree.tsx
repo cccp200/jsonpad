@@ -149,6 +149,7 @@ export const JsonTree = forwardRef<JsonTreeHandle, JsonTreeProps>(function JsonT
     }
 
     function recompute() {
+      if (!container) return;
       const nodes = Array.from(container.querySelectorAll<HTMLElement>('[data-json-match="true"]'));
       matchElementsRef.current = nodes;
       const scrollHeight = container.scrollHeight || 1;
