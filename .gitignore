@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Node
+node_modules/
+src/ClientApp/dist/
+
+# Built client output copied into the API for publish
+src/Api/wwwroot/*
+!src/Api/wwwroot/.gitkeep
+
+# Local settings
+local.settings.json
+appsettings.Local.json
+
+# OS/editor
+.vs/
+.idea/
+*.log
