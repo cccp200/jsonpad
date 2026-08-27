@@ -6,7 +6,7 @@
 # deliberately limited to the single resource group this project owns.
 set -euo pipefail
 
-GITHUB_REPO="<your-github-username>/jsonpad"   # <-- fill in before running
+GITHUB_REPO="cccp200/jsonpad"
 SUBSCRIPTION_ID="9f4dc8ac-2fc8-4ca8-a1b7-9989e2bf9326"
 RESOURCE_GROUP="rg-jsonpad-prod-neu"
 LOCATION="northeurope"
