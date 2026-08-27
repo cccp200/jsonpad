@@ -6,6 +6,12 @@
   --sidebar-bg: #f7f7f8;
   --accent: #2563eb;
   --error: #dc2626;
+  --json-key: #7c3aed;
+  --json-string: #059669;
+  --json-number: #b45309;
+  --json-boolean: #2563eb;
+  --json-mark-bg: #fde68a;
+  --json-mark-active-bg: #f97316;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -15,6 +21,12 @@
     --border: #2e303a;
     --sidebar-bg: #1f2028;
     --accent: #60a5fa;
+    --json-key: #c4b5fd;
+    --json-string: #34d399;
+    --json-number: #fbbf24;
+    --json-boolean: #60a5fa;
+    --json-mark-bg: #92600a;
+    --json-mark-active-bg: #f97316;
   }
 }
 
